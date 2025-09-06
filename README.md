@@ -1,5 +1,4 @@
-# Shadcn-UI Template Usage Instructions
-
+# ObrixLabs AI Community App
 ## technology stack
 
 This project is built with:
